@@ -15,6 +15,8 @@ import FeedbackDetailPage from '@/pages/FeedbackDetailPage';
 import KontaktPage from '@/pages/KontaktPage';
 import KontaktDetailPage from '@/pages/KontaktDetailPage';
 // <custom:imports>
+const IntentPosteingangBearbeitenPage = lazy(() => import('@/pages/intents/PosteingangBearbeitenPage'));
+const IntentNeueKontaktanfragePage = lazy(() => import('@/pages/intents/NeueKontaktanfragePage'));
 // </custom:imports>
 
 // Lazy: public pages live outside <Layout> and only load on /#/public/:slug —
@@ -61,6 +63,8 @@ export default function App() {
                 <Route path="admin" element={<AdminPage />} />
                 <Route path="verwaltung/oeffentliche-seiten" element={<PublicPagesAdmin />} />
                 {/* <custom:routes> */}
+                <Route path="intents/posteingang-bearbeiten" element={<Suspense fallback={null}><IntentPosteingangBearbeitenPage /></Suspense>} />
+                <Route path="intents/neue-kontaktanfrage" element={<Suspense fallback={null}><IntentNeueKontaktanfragePage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>
