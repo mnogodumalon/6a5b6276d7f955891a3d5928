@@ -1,0 +1,21 @@
+{
+  "FeedbackDialog.tsx": {
+    "userId": "z. B. user_12345",
+    "username": "Dein Anzeigename",
+    "pageUrl": "z. B. https://app.example.com/settings",
+    "email": "deine@email.com",
+    "category": "Wähle eine Kategorie",
+    "categoryOther": "z. B. Datenexport",
+    "details": "Beschreibe das Problem oder deine Idee detailliert...",
+    "chat_history": "JSON-Chatverlauf (optional)"
+  },
+  "KontaktDialog.tsx": {
+    "userId": "z. B. user_12345",
+    "username": "Dein Anzeigename",
+    "pageUrl": "z. B. https://app.example.com/dashboard",
+    "email": "deine@email.com",
+    "category": "Wähle eine Kategorie",
+    "categoryOther": "z. B. Schulung anfordern",
+    "details": "Wie können wir dir helfen? Bitte beschreib dein Anliegen..."
+  }
+}

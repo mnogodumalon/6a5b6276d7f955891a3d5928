@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Feedback": {
+      "placeholders_set": 8,
+      "defaults_keys": ["status"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten für Benutzerfeedback — keine Applookups mit numerischen Targets, keine berechenbaren Mengen oder Preise, keine Datums-Paare für Differenzen"
+    },
+    "Kontakt": {
+      "placeholders_set": 7,
+      "defaults_keys": ["status"],
+      "computed_keys": [],
+      "reason": "Reine Kontaktdaten für Anfragen — keine Applookups, keine numerischen Felder außer Klassifikation, keine Berechnung möglich"
+    }
+  }
+}

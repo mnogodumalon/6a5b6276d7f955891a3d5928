@@ -1,0 +1,27 @@
+{
+  "pages": {
+    "en": {
+      "Abgeschlossen": "Completed",
+      "Abschließen": "Complete",
+      "Alle Anfragen bearbeitet — keine offenen Einträge.": "All requests processed — no open entries.",
+      "Alles bearbeitet — großartig!": "All handled — great!",
+      "Anonym": "Anonymous",
+      "Bearbeiten": "Edit",
+      "Erstelle dein erstes Feedback oder deine erste Kontaktanfrage.": "Create your first feedback or your first contact request.",
+      "Erstes Feedback aufnehmen": "Record First Feedback",
+      "Filtert nach:": "Filter by:",
+      "In Bearbeitung": "In Progress",
+      "In Bearbeitung setzen": "Set In Progress",
+      "Kategorien": "Categories",
+      "Kontakt — {0}": "Contact — {0}",
+      "Kontaktanfrage": "Contact Request",
+      "Neues Feedback": "New Feedback",
+      "Noch keine Einträge": "No Entries Yet",
+      "Offen": "Open",
+      "Offen & wartend": "Open & Pending",
+      "Zurücksetzen": "Reset",
+      "{0} warte{1} auf Antwort.": "{0} waiting for a response."
+    }
+  },
+  "v": 1
+}
